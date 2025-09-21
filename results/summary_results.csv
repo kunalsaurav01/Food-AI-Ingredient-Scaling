@@ -1,0 +1,6 @@
+Method,MAE_mean,MAE_std,MAPE_mean,MAPE_std,RMSE_mean,RMSE_std,R2_mean,R2_std
+Linear Scaling,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+Ratio Scaling,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+Power Law Scaling,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+"Weighted Average (Linear: 0.7, Ratio: 0.3)",8.516579254690346e-17,3.678279201489504e-17,2.72686356925477e-15,1.4484314287987793e-15,2.425942631206892e-16,5.130123297235256e-17,1.0,0.0
+"Weighted Average (Linear: 0.5, Ratio: 0.5)",0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0

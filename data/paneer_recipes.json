@@ -1,0 +1,194 @@
+{
+    "paneer_butter_masala": {
+        "serving_1": {
+            "paneer": "200g",
+            "onion": "1 medium",
+            "tomato": "2 medium",
+            "butter": "2 tbsp",
+            "cream": "50ml",
+            "ginger_garlic_paste": "1 tsp",
+            "red_chili_powder": "1/2 tsp",
+            "garam_masala": "1/4 tsp",
+            "salt": "1/2 tsp"
+        },
+        "serving_2": {
+            "paneer": "400g",
+            "onion": "2 medium",
+            "tomato": "4 medium",
+            "butter": "4 tbsp",
+            "cream": "100ml",
+            "ginger_garlic_paste": "2 tsp",
+            "red_chili_powder": "1 tsp",
+            "garam_masala": "1/2 tsp",
+            "salt": "1 tsp"
+        },
+        "serving_3": {
+            "paneer": "600g",
+            "onion": "3 medium",
+            "tomato": "6 medium",
+            "butter": "6 tbsp",
+            "cream": "150ml",
+            "ginger_garlic_paste": "3 tsp",
+            "red_chili_powder": "1.5 tsp",
+            "garam_masala": "3/4 tsp",
+            "salt": "1.5 tsp"
+        },
+        "serving_4": {
+            "paneer": "800g",
+            "onion": "4 medium",
+            "tomato": "8 medium",
+            "butter": "8 tbsp",
+            "cream": "200ml",
+            "ginger_garlic_paste": "4 tsp",
+            "red_chili_powder": "2 tsp",
+            "garam_masala": "1 tsp",
+            "salt": "2 tsp"
+        }
+    },
+    "palak_paneer": {
+        "serving_1": {
+            "paneer": "150g",
+            "spinach": "300g",
+            "onion": "1 small",
+            "tomato": "1 medium",
+            "oil": "2 tbsp",
+            "cream": "30ml",
+            "ginger_garlic_paste": "1 tsp",
+            "cumin_seeds": "1/2 tsp",
+            "salt": "1/2 tsp"
+        },
+        "serving_2": {
+            "paneer": "300g",
+            "spinach": "600g",
+            "onion": "2 small",
+            "tomato": "2 medium",
+            "oil": "4 tbsp",
+            "cream": "60ml",
+            "ginger_garlic_paste": "2 tsp",
+            "cumin_seeds": "1 tsp",
+            "salt": "1 tsp"
+        },
+        "serving_3": {
+            "paneer": "450g",
+            "spinach": "900g",
+            "onion": "3 small",
+            "tomato": "3 medium",
+            "oil": "6 tbsp",
+            "cream": "90ml",
+            "ginger_garlic_paste": "3 tsp",
+            "cumin_seeds": "1.5 tsp",
+            "salt": "1.5 tsp"
+        },
+        "serving_4": {
+            "paneer": "600g",
+            "spinach": "1200g",
+            "onion": "4 small",
+            "tomato": "4 medium",
+            "oil": "8 tbsp",
+            "cream": "120ml",
+            "ginger_garlic_paste": "4 tsp",
+            "cumin_seeds": "2 tsp",
+            "salt": "2 tsp"
+        }
+    },
+    "paneer_tikka": {
+        "serving_1": {
+            "paneer": "200g",
+            "yogurt": "100ml",
+            "bell_pepper": "1 small",
+            "onion": "1 small",
+            "ginger_garlic_paste": "1 tsp",
+            "red_chili_powder": "1/2 tsp",
+            "turmeric": "1/4 tsp",
+            "garam_masala": "1/4 tsp",
+            "oil": "1 tbsp",
+            "salt": "1/2 tsp"
+        },
+        "serving_2": {
+            "paneer": "400g",
+            "yogurt": "200ml",
+            "bell_pepper": "2 small",
+            "onion": "2 small",
+            "ginger_garlic_paste": "2 tsp",
+            "red_chili_powder": "1 tsp",
+            "turmeric": "1/2 tsp",
+            "garam_masala": "1/2 tsp",
+            "oil": "2 tbsp",
+            "salt": "1 tsp"
+        },
+        "serving_3": {
+            "paneer": "600g",
+            "yogurt": "300ml",
+            "bell_pepper": "3 small",
+            "onion": "3 small",
+            "ginger_garlic_paste": "3 tsp",
+            "red_chili_powder": "1.5 tsp",
+            "turmeric": "3/4 tsp",
+            "garam_masala": "3/4 tsp",
+            "oil": "3 tbsp",
+            "salt": "1.5 tsp"
+        },
+        "serving_4": {
+            "paneer": "800g",
+            "yogurt": "400ml",
+            "bell_pepper": "4 small",
+            "onion": "4 small",
+            "ginger_garlic_paste": "4 tsp",
+            "red_chili_powder": "2 tsp",
+            "turmeric": "1 tsp",
+            "garam_masala": "1 tsp",
+            "oil": "4 tbsp",
+            "salt": "2 tsp"
+        }
+    },
+    "paneer_makhani": {
+        "serving_1": {
+            "paneer": "200g",
+            "tomato": "3 medium",
+            "cashews": "20g",
+            "butter": "2 tbsp",
+            "cream": "60ml",
+            "onion": "1 small",
+            "ginger_garlic_paste": "1 tsp",
+            "red_chili_powder": "1/2 tsp",
+            "garam_masala": "1/4 tsp",
+            "salt": "1/2 tsp"
+        },
+        "serving_2": {
+            "paneer": "400g",
+            "tomato": "6 medium",
+            "cashews": "40g",
+            "butter": "4 tbsp",
+            "cream": "120ml",
+            "onion": "2 small",
+            "ginger_garlic_paste": "2 tsp",
+            "red_chili_powder": "1 tsp",
+            "garam_masala": "1/2 tsp",
+            "salt": "1 tsp"
+        },
+        "serving_3": {
+            "paneer": "600g",
+            "tomato": "9 medium",
+            "cashews": "60g",
+            "butter": "6 tbsp",
+            "cream": "180ml",
+            "onion": "3 small",
+            "ginger_garlic_paste": "3 tsp",
+            "red_chili_powder": "1.5 tsp",
+            "garam_masala": "3/4 tsp",
+            "salt": "1.5 tsp"
+        },
+        "serving_4": {
+            "paneer": "800g",
+            "tomato": "12 medium",
+            "cashews": "80g",
+            "butter": "8 tbsp",
+            "cream": "240ml",
+            "onion": "4 small",
+            "ginger_garlic_paste": "4 tsp",
+            "red_chili_powder": "2 tsp",
+            "garam_masala": "1 tsp",
+            "salt": "2 tsp"
+        }
+    }
+}

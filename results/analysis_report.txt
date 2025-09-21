@@ -1,0 +1,42 @@
+INGREDIENT SCALING METHODS EVALUATION REPORT
+==================================================
+
+SUMMARY OF RESULTS:
+--------------------
+
+Linear Scaling:
+  MAE: 0.0000 ± 0.0000
+  MAPE: 0.00% ± 0.00%
+  RMSE: 0.0000 ± 0.0000
+  R²: 1.0000 ± 0.0000
+
+Ratio Scaling:
+  MAE: 0.0000 ± 0.0000
+  MAPE: 0.00% ± 0.00%
+  RMSE: 0.0000 ± 0.0000
+  R²: 1.0000 ± 0.0000
+
+Power Law Scaling:
+  MAE: 0.0000 ± 0.0000
+  MAPE: 0.00% ± 0.00%
+  RMSE: 0.0000 ± 0.0000
+  R²: 1.0000 ± 0.0000
+
+Weighted Average (Linear: 0.7, Ratio: 0.3):
+  MAE: 0.0000 ± 0.0000
+  MAPE: 0.00% ± 0.00%
+  RMSE: 0.0000 ± 0.0000
+  R²: 1.0000 ± 0.0000
+
+Weighted Average (Linear: 0.5, Ratio: 0.5):
+  MAE: 0.0000 ± 0.0000
+  MAPE: 0.00% ± 0.00%
+  RMSE: 0.0000 ± 0.0000
+  R²: 1.0000 ± 0.0000
+
+BEST METHODS BY METRIC:
+-------------------------
+Best MAE: Linear Scaling (0.0000)
+Best MAPE: Linear Scaling (0.00%)
+Best RMSE: Linear Scaling (0.0000)
+Best R²: Linear Scaling (1.0000)
